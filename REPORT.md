@@ -26,7 +26,7 @@ Nhãn gán sẵn từ YOLO26x gặp các lỗi chính sau:
 > Lấy số liệu từ hàng `synth_only` trong `compare`. Điền AP50 synth trừ AP50 thật vào dòng dưới, làm tròn đến một chữ số thập phân. Dẫn tên ảnh có vật bị bỏ sót và nêu một khác biệt giữa ảnh thật với ảnh mô phỏng.
 
 Domain gap (điểm AP50): 64.3
-|
+
 | Baseline | AP50 thật | AP50 car (ảnh thật) | AP50 person (ảnh thật) | AP50 synth 
 |---|---:|---:|---:|---:|
 | real_only | 57.5 | 65.8 | 49.3 | 90.2 |
