@@ -1,0 +1,10 @@
+{
+  "note": "Như thu3 , thêm augmentation nâng cao offline: đổi màu ảnh synth theo ảnh thật (hist), 1 bản sao mỗi ảnh, dán thêm tối đa 2 người. Không dùng fliplr để tách riêng tác động.",
+  "real": 1,
+  "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {"copies": 1, "style": "hist", "apply_to": "synth", "paste_person": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

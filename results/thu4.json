@@ -1,0 +1,82 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm augmentation đơn giản: lật ngang ảnh với xác suất 0,5 (fliplr). Chỉ đổi một thứ so với thu3.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 131,
+  "labels": "d0714438663c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 34,
+        "tp": 12,
+        "fp": 4,
+        "ap50": 54.9,
+        "recall": 35.3,
+        "precision": 75.0
+      },
+      "car": {
+        "support": 108,
+        "tp": 64,
+        "fp": 19,
+        "ap50": 66.9,
+        "recall": 59.3,
+        "precision": 77.1
+      },
+      "all": {
+        "support": 142,
+        "tp": 76,
+        "fp": 23,
+        "ap50": 60.9,
+        "recall": 53.5,
+        "precision": 76.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.2,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 3,
+        "ap50": 98.8,
+        "recall": 95.5,
+        "precision": 87.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 4,
+        "ap50": 99.0,
+        "recall": 95.8,
+        "precision": 92.0
+      }
+    }
+  }
+}

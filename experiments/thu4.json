@@ -1,0 +1,10 @@
+{
+  "note": "Thêm augmentation đơn giản: lật ngang ảnh với xác suất 0,5 (fliplr). Chỉ đổi một thứ so với thu3.",
+  "real": 1,
+  "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
